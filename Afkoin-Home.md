@@ -1,1 +1,1 @@
-Welcome to the AFKOIN wiki!
+Welcome to the AFKOIN wiki!.We begin to ceeate omniverses within metaverse.Eventualy omniverse wil dominate.I envision the Omniverse as a peice of difital real wstate tha could migrate or even fly.Imagine a omniverse that lives qithin rhe metaverse that is indistructible as blockchain and could possibly transform to dock on other omniverse. 
